@@ -1,0 +1,15 @@
+{
+  "name": "FitTrack — PPL 6 mois",
+  "short_name": "FitTrack",
+  "description": "Suivi musculation Push/Pull/Legs + nutrition",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1115",
+  "theme_color": "#ff6b1a",
+  "icons": [
+    {"src": "icon.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

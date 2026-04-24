@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<meta name="theme-color" content="#ff6b1a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="FitTrack">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="main.css">
+<title>FitTrack — PPL 6 mois</title>
+</head>
+<body>
+
+<div id="toast-host"></div>
+<div id="modal-host"></div>
+
+<header id="app-header">
+  <h1 id="view-title">Dashboard</h1>
+  <div class="header-actions">
+    <button id="btn-theme" class="icon-btn" aria-label="Thème">◐</button>
+  </div>
+</header>
+
+<main id="view"></main>
+
+<nav id="tabbar">
+  <a href="#/dashboard" data-tab="dashboard"><span class="tab-ico">▣</span><span>Accueil</span></a>
+  <a href="#/session" data-tab="session"><span class="tab-ico">⚡</span><span>Séance</span></a>
+  <a href="#/nutrition" data-tab="nutrition"><span class="tab-ico">◊</span><span>Nutrition</span></a>
+  <a href="#/body" data-tab="body"><span class="tab-ico">◉</span><span>Corps</span></a>
+  <a href="#/more" data-tab="more"><span class="tab-ico">≡</span><span>Plus</span></a>
+</nav>
+
+<!-- Data first, code after -->
+<script src="data-exercises.js"></script>
+<script src="data-foods.js"></script>
+<script src="data-program-part1.js"></script>
+<script src="data-program-part2.js"></script>
+<script src="data-program.js"></script>
+
+<!-- Core modules -->
+<script src="progress.js"></script>
+<script src="ui.js"></script>
+
+<!-- Feature modules -->
+<script src="sessions.js"></script>
+<script src="nutrition.js"></script>
+<script src="body.js"></script>
+<script src="dashboard.js"></script>
+<script src="program.js"></script>
+<script src="exercises.js"></script>
+<script src="settings.js"></script>
+
+<!-- Router last -->
+<script src="app.js"></script>
+</body>
+</html>
